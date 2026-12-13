@@ -1,14 +1,56 @@
+# Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Logs and experiment trackers
+*.log
+wandb/
+tensorboard/
+.lightning/
+mlruns/
+
+# Checkpoints and model weights
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Generated caches and temporary artifacts
+**/__pycache__/
+**/.cache/
+**/cache/
+*.tmp
+*.swp
+.DS_Store
+
+# Large geometry / point-cloud exports
 *.stl
 *.obj
 *.ply
 *.step
 *.stp
+*.brep
+*.iges
+*.igs
+
+# Array dumps (keep small, intentionally versioned manifests/configs instead)
+*.npy
 *.npz
-*.pt
-*.pth
-*.ckpt
-*.safetensors
-*.log
+
+# NOTE:
+# Do not globally ignore *.json, *.jsonl, configs/, outputs/, or experiment folders.
+# Some JSON/JSONL files are essential manifests, configs, metrics, or audit evidence.
+# Existing tracked files remain tracked; review generated outputs before untracking them.
