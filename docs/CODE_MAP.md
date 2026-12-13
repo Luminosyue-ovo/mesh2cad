@@ -21,11 +21,11 @@ include generated Python, so file counts do not measure maintained source size.
 
 | Task | Current files | Status |
 | --- | --- | --- |
-| P1 preparation and training | [`p1_prepare_masks.py`](../p1_prepare_masks.py), [`p1_preflight.py`](../p1_preflight.py), [`p1_train_entrypoint.py`](../p1_train_entrypoint.py), [`prepare_p1_cq_overfit.py`](../prepare_p1_cq_overfit.py) | Preserve paths until data, checkpoint, and import contracts are recorded |
-| P3 batch construction and validation | [`p3_batch.py`](../p3_batch.py), [`p3_parts_batch.py`](../p3_parts_batch.py), [`finalize_p3_parts_results.py`](../finalize_p3_parts_results.py) | `finalize_p3_parts_results.py` has a pre-existing AST syntax error; do not treat it as a verified runnable entry point |
-| PartSAM preparation | [`build_partsam_p1.py`](../build_partsam_p1.py) | Byte-identical copies exist in experiment and output directories; identify the authoritative entry before consolidation |
+| P1 preparation and training | [`p1_prepare_masks.py`](../scripts/data/p1_prepare_masks.py), [`p1_preflight.py`](../scripts/data/p1_preflight.py), [`p1_train_entrypoint.py`](../scripts/data/p1_train_entrypoint.py), [`prepare_p1_cq_overfit.py`](../scripts/data/prepare_p1_cq_overfit.py) | Preserve paths until data, checkpoint, and import contracts are recorded |
+| P3 batch construction and validation | [`p3_batch.py`](../scripts/maintenance/p3_batch.py), [`p3_parts_batch.py`](../scripts/maintenance/p3_parts_batch.py), [`finalize_p3_parts_results.py`](../scripts/maintenance/finalize_p3_parts_results.py) | `finalize_p3_parts_results.py` has a pre-existing AST syntax error; do not treat it as a verified runnable entry point |
+| PartSAM preparation | [`build_partsam_p1.py`](../scripts/data/build_partsam_p1.py) | Byte-identical copies exist in experiment and output directories; identify the authoritative entry before consolidation |
 | Evaluation and diagnostics | [`ast_parameter_audit.py`](../ast_parameter_audit.py), [`operation_confusion_audit.py`](../operation_confusion_audit.py), [`placement_scale_audit.py`](../placement_scale_audit.py) | `placement_scale_audit.py` has a pre-existing AST syntax error |
-| Visualization | [`visualization_protocol_v2.py`](../visualization_protocol_v2.py), [`render_p3_samples.py`](../render_p3_samples.py), [`visualize_airplane_smooth.py`](../visualize_airplane_smooth.py) | Case-specific scripts; do not infer general library status |
+| Visualization | [`visualization_protocol_v2.py`](../scripts/visualization/visualization_protocol_v2.py), [`render_p3_samples.py`](../scripts/visualization/render_p3_samples.py), [`visualize_airplane_smooth.py`](../scripts/visualization/visualize_airplane_smooth.py) | Case-specific scripts; do not infer general library status |
 
 ## What the inventory says
 
