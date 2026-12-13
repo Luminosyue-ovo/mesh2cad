@@ -51,6 +51,7 @@ There is no single universal install/run command for the entire research workspa
 5. Record the command, config, random seed, code revision, and output location.
 
 The [repository organization guide](docs/REPOSITORY_GUIDE.md) explains the current layout and the staged cleanup plan.
+For the current code locations and entry points, use the [code map](docs/CODE_MAP.md).
 
 ## Repository status
 
