@@ -13,7 +13,8 @@ include generated Python, so file counts do not measure maintained source size.
 | [cad_spatial_dataset/](../cad_spatial_dataset/) | Dataset-side notes and small processing code | Inspect its existing notes and manifests before use |
 | [local_third_party/](../local_third_party/) | Local additions to pinned upstream projects | [Upstream and patch notes](../local_third_party/README.md) |
 | [outputs/](../outputs/) | Existing run outputs and historical copies | Treat as experimental evidence until consumers are checked |
-| `p3_*`, `partsam*`, `mesh2cad_stl_00/` | Case-specific code and generated CAD collections | Check imports and experiment provenance before moving |
+| [artifacts/legacy/](../artifacts/legacy/) | First batch of grouped generated CAD and historical P3 results | [Move map and constraints](../artifacts/README.md) |
+| `p3_*`, `partsam*` | Remaining case-specific code and generated CAD collections | Check imports and experiment provenance before moving |
 | [experiments/](../experiments/) | Curated experiment index; most experiments still live at old paths | [Experiment index](../experiments/README.md) |
 
 ## Root-level entry points

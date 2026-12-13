@@ -40,11 +40,14 @@ mesh2cad/
 │   ├── reproduction/
 │   └── third_party/
 ├── tests/
+├── artifacts/legacy/              # interim home for preserved historical outputs
 ├── third_party/                   # only if upstream/patch workflow is standardized
 └── local_third_party/             # retain until patch migration is verified
 ```
 
 The target tree is a destination, not a claim that all these directories or modules already exist.
+`artifacts/legacy/` is an interim grouping for already tracked results, not
+the final storage policy; externalization still requires manifests and consumer checks.
 
 ## 3. Classification rules
 

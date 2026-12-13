@@ -7,8 +7,9 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection, Line3DCollection
 
-ROOT = Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases_cad_results/samples/tank/xpart_parts')
-OUT = Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases_cad_results/visualization')
+BASE = Path(__file__).resolve().parent/'artifacts/legacy/p3_xpart_open_cases_cad_results'
+ROOT = BASE/'samples/tank/xpart_parts'
+OUT = BASE/'visualization'
 OUT.mkdir(parents=True, exist_ok=True)
 
 def load(p):

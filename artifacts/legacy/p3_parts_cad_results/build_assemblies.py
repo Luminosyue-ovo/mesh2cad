@@ -17,7 +17,7 @@ from OCP.IFSelect import IFSelect_RetDone
 from OCP.STEPControl import STEPControl_AsIs, STEPControl_Reader, STEPControl_Writer
 from OCP.TopoDS import TopoDS_Compound
 
-ROOT = Path("/data/home/cuiyuehan/project/mesh2cad/p3_parts_cad_results")
+ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "assembly"
 
 

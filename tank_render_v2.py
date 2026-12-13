@@ -10,7 +10,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.collections import PolyCollection, LineCollection
 
-ROOT=Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases_cad_results')
+ROOT=Path(__file__).resolve().parent/'artifacts/legacy/p3_xpart_open_cases_cad_results'
 OUT=ROOT/'visualization/tank_edges_v2'
 (OUT/'parts').mkdir(parents=True,exist_ok=True)
 BG='#f4f7fb'

@@ -5,7 +5,7 @@ from pathlib import Path
 import json,csv,time,hashlib,subprocess,sys,shutil,traceback
 from concurrent.futures import ProcessPoolExecutor,as_completed
 ROOT=Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases')
-OUT=ROOT.with_name('p3_parts_cad_results')
+OUT=Path(__file__).resolve().parent/'artifacts/legacy/p3_parts_cad_results'
 QUARANTINE=ROOT.with_name('p3_parts_cad_quarantine')
 THRESHOLD=0.90
 MODEL_CODE=r'''

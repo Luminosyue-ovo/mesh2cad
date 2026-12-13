@@ -24,7 +24,8 @@ The repository contains multiple research iterations. Not every script or experi
 | `scripts/` | Experiment scripts, training/inference utilities, audits, and pipeline tools |
 | `ours3/` | Experiment-specific runs, case studies, and supporting scripts |
 | `cad_spatial_dataset/` | Dataset documentation and repository-side dataset metadata |
-| `mesh2cad_stl_00/`, `p3_*/`, `partsam*/` | Dataset or experiment-specific assets/outputs; inspect before moving or cleaning |
+| `artifacts/legacy/` | Preserved generated CAD and historical result directories moved from the repository root |
+| `p3_*/`, `partsam*/` | Remaining case-specific code and outputs; inspect before moving or cleaning |
 | `local_third_party/` | Local modifications and additions based on pinned upstream projects; see its README |
 | `outputs/` | Existing generated outputs and experiment artifacts |
 | `docs/` | Repository organization, data policy, and reproduction guidance |
@@ -55,7 +56,7 @@ For the current code locations and entry points, use the [code map](docs/CODE_MA
 
 ## Repository status
 
-This branch introduces documentation and repository hygiene first. It deliberately does **not** bulk-move or delete existing experiment files: those operations require dependency and reproducibility checks against the active lab workspace.
+This branch groups a first batch of generated CAD and historical result directories under `artifacts/legacy/`. Their original names and contents are preserved; active experiment directories remain at their existing paths until dependency and reproducibility checks are complete.
 
 ## Citation and use
 

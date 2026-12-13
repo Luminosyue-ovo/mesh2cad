@@ -8,7 +8,7 @@ from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 import trimesh
 
 P3 = Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases')
-OUT = Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases_cad_results')
+OUT = Path(__file__).resolve().parent/'artifacts/legacy/p3_xpart_open_cases_cad_results'
 MAN = OUT/'all_manifest.csv'
 DEST = OUT/'visualization'
 DEST.mkdir(parents=True, exist_ok=True)

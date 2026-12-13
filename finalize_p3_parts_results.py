@@ -2,7 +2,7 @@
 import csv, json
 from collections import defaultdict
 
-OUT = Path('/data/home/cuiyuehan/project/mesh2cad/p3_parts_cad_results')
+OUT = Path(__file__).resolve().parent/'artifacts/legacy/p3_parts_cad_results'
 rows = list(csv.DictReader((OUT/'all_manifest.csv').open()))
 by = defaultdict(list)
 for r in rows:

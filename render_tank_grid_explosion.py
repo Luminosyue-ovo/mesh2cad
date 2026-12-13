@@ -5,8 +5,9 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection, Line3DCollection
 
-ROOT=Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases_cad_results/samples/tank/xpart_parts')
-OUT=Path('/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases_cad_results/visualization'); OUT.mkdir(parents=True,exist_ok=True)
+BASE=Path(__file__).resolve().parent/'artifacts/legacy/p3_xpart_open_cases_cad_results'
+ROOT=BASE/'samples/tank/xpart_parts'
+OUT=BASE/'visualization'; OUT.mkdir(parents=True,exist_ok=True)
 def load(p):
     m=trimesh.load(p,force='mesh',process=False)
     if isinstance(m,trimesh.Scene): m=trimesh.util.concatenate(tuple(m.geometry.values()))

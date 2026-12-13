@@ -1,5 +1,8 @@
 # p3_xpart_open_cases STL → CAD
 
+当前仓库位置：`artifacts/legacy/p3_xpart_open_cases_cad_results/`。
+以下指标保留原实验记录；服务器原始输出路径已在目录整理时迁移。
+
 处理目录：`/data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases`
 
 ## 结果
@@ -26,7 +29,7 @@
 
 ## 输出结构
 
-`p3_xpart_open_cases_cad_results/samples/<原 STL 相对路径去掉 .stl>/` 下每个样本包含：
+`artifacts/legacy/p3_xpart_open_cases_cad_results/samples/<原 STL 相对路径去掉 .stl>/` 下每个样本包含：
 
 - `cad_model.py`：独立可运行的 CadQuery/OCP CAD 重建代码，内嵌降面三角网格数据；
 - `mesh_decimated.stl`：最多 5,000 面的重建输入；
@@ -46,7 +49,7 @@
 单个样本：
 
 ```bash
-cd /data/home/cuiyuehan/project/mesh2cad/p3_xpart_open_cases_cad_results/samples/tank/xpart_parts/PART_000
+cd artifacts/legacy/p3_xpart_open_cases_cad_results/samples/tank/xpart_parts/PART_000
 python3 cad_model.py
 ```
 
