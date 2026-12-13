@@ -1,34 +1,61 @@
-# mesh2cad
+# Mesh2CAD
 
-Private source snapshot for the mesh-to-CAD project.
+Research codebase for mesh-to-CAD reconstruction and executable CAD generation.
 
-This repository contains project source files (`.py`, `.sh`, `.md`) from the lab working tree. It does not contain meshes, CAD solids, checkpoints, or experiment binaries. Those files are about 898GB and stay on the lab server at:
+This repository is a **source-code snapshot of the lab workspace**, not a self-contained release package. It contains Python and shell scripts, experiment-specific code, documentation, and local patches to selected third-party projects.
 
-`/data/home/cuiyuehan/project/mesh2cad`
+## Project scope
 
-GitHub rejects files larger than 100MB, so the dataset cannot be pushed here. Hugging Face was unreachable from this server when this snapshot was made.
+The current codebase covers several connected research and engineering components:
 
-## Not included
+- Mesh and part-level data preparation
+- Geometry processing and segmentation integrations (including PartSAM and XPart)
+- CAD representations, DSLs, and curve-token experiments
+- Model integration and training/inference workflows (including SpatialLM)
+- CAD construction, assembly, STEP export, and geometry validation
+- Experiment audits, metrics, visualizations, and case studies
 
-Third-party checkouts are not vendored. Use their upstream repositories:
+The repository contains multiple research iterations. Not every script or experiment directory is a supported, end-to-end pipeline. Check the relevant experiment README before running code.
 
-- CADFit
-- DeepCAD
-- Dora
-- Hunyuan3D-Part
-- BGPSeg
-- SpatialLM
+## Repository contents
 
-Downloaded foundation weights in `external_checkpoints/` are also omitted.
+| Path | Purpose |
+|---|---|
+| `scripts/` | Experiment scripts, training/inference utilities, audits, and pipeline tools |
+| `ours3/` | Experiment-specific runs, case studies, and supporting scripts |
+| `cad_spatial_dataset/` | Dataset documentation and repository-side dataset metadata |
+| `mesh2cad_stl_00/`, `p3_*/`, `partsam*/` | Dataset or experiment-specific assets/outputs; inspect before moving or cleaning |
+| `local_third_party/` | Local modifications and additions based on pinned upstream projects; see its README |
+| `outputs/` | Existing generated outputs and experiment artifacts |
+| `docs/` | Repository organization, data policy, and reproduction guidance |
+| `experiments/` | Curated entry points and indexes for reproducible research experiments |
 
-## Local data directories
+## Data and checkpoints
 
-These remain only on the lab server:
+Large source datasets, meshes, CAD solids, generated STEP files, caches, and model checkpoints are **not intended to be committed to Git**. The lab working copy keeps the large assets outside the source snapshot (historically under `/data/home/cuiyuehan/project/mesh2cad`).
 
-- `cad_spatial_dataset/`
-- `mesh2cad_stl_00/`, `mesh2cad_stl_03/`, `mesh2cad_stl_04/`
-- `partsam/`, `partsam_cad_iou_top1000_v1/`
-- `p3_parts_cad_results/`, `p3_xpart_open_cases/`, and other `p3_xpart_*` results
-- `ours3/`
-- `outputs/`
-- `mesh2cad/00/`
+See [Data and Artifact Policy](docs/DATA_AND_ARTIFACTS.md) before adding data or generated files. Dataset documentation and manifests may be committed when they are small, versioned, and useful for reproducing an experiment.
+
+## Third-party code
+
+`local_third_party/` records local changes on top of upstream projects. These are not a replacement for the upstream repositories. Before reproducing an integration, read [local_third_party/README.md](local_third_party/README.md), check out the recorded upstream commit, and apply the documented local changes.
+
+## Reproduction
+
+There is no single universal install/run command for the entire research workspace because experiments use different upstream environments and dependencies.
+
+1. Identify the experiment in [experiments/README.md](experiments/README.md).
+2. Read that experiment's README and configuration.
+3. Confirm the required dataset, checkpoint, upstream commit, and environment.
+4. Run its preflight/verification step before training or batch inference.
+5. Record the command, config, random seed, code revision, and output location.
+
+The [repository organization guide](docs/REPOSITORY_GUIDE.md) explains the current layout and the staged cleanup plan.
+
+## Repository status
+
+This branch introduces documentation and repository hygiene first. It deliberately does **not** bulk-move or delete existing experiment files: those operations require dependency and reproducibility checks against the active lab workspace.
+
+## Citation and use
+
+This repository is a research code snapshot. For paper-specific results, use the exact experiment configuration, data split, checkpoint, and evaluation script associated with that result. Do not infer a result from a directory name alone.
